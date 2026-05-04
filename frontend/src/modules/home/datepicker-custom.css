@@ -1,0 +1,51 @@
+﻿/* กล่องหลักของปฏิทิน */
+.react-datepicker {
+  font-family: 'Serif', 'Prompt', sans-serif !important;
+  border: none !important;
+  border-radius: 16px !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+  background-color: #ffffff !important;
+  padding: 8px !important;
+}
+
+/* ส่วนหัวปฏิทิน */
+.react-datepicker__header {
+  background-color: #ffffff !important;
+  border-bottom: 1px solid #f3ead8 !important;
+  border-top-left-radius: 16px !important;
+  border-top-right-radius: 16px !important;
+  padding-top: 12px !important;
+}
+
+/* ชื่อเดือนและปี */
+.react-datepicker__current-month {
+  color: #261a0d !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+/* ตัวเลขวันที่ */
+.react-datepicker__day {
+  color: #4a4a4a !important;
+  border-radius: 50% !important; /* ทำให้เป็นวงกลมเวลา hover */
+  transition: all 0.2s ease !important;
+}
+
+/* วันที่ hover */
+.react-datepicker__day:hover {
+  background-color: #f3ead8 !important;
+  color: #261a0d !important;
+}
+
+/* วันที่ถูกเลือก */
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: #bfa054 !important; /* สีทอง */
+  color: #ffffff !important;
+}
+
+/* ซ่อนสามเหลี่ยมด้านบนเพื่อให้หน้าตาเรียบขึ้น */
+.react-datepicker__triangle {
+  display: none !important;
+}
