@@ -1,6 +1,6 @@
 ﻿
 
-import { Waves, Utensils, Coffee, Anchor } from "lucide-react"; // Import icon ที่ต้องการ
+import { Waves, Utensils, Anchor } from "lucide-react";
 
 const Facilities = () => {
   const items = [
@@ -13,11 +13,6 @@ const Facilities = () => {
       title: "ร้านอาหาร", 
       desc: "รสชาติท้องถิ่น ท่ามกลางเสียงคลื่นและลมทะเลสิชล", 
       icon: <Utensils size={24} strokeWidth={1.5} /> 
-    },
-    { 
-      title: "Blue Surf Cafe", 
-      desc: "จิบกาแฟรับลมทะเล ในบรรยากาศสุดชิลล์ที่สิชล", 
-      icon: <Coffee size={24} strokeWidth={1.5} /> 
     },
     { 
       title: "กิจกรรมทางน้ำ", 

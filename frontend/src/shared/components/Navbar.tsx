@@ -17,7 +17,6 @@ const Navbar = () => {
     { name: "ห้องพัก", path: "/rooms" },
     { name: "จองห้องพัก", path: "/booking" },
     { name: "ติดตามการจอง", path: "/booking-tracking" },
-    { name: "Blue Surf Cafe", path: "/cafe" },
   ];
 
   const userLabel = user?.full_name?.trim() || "บัญชีผู้ใช้";

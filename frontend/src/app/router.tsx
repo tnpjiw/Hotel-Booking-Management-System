@@ -7,7 +7,6 @@ import HomePage from "../pages/frontend/HomePage";
 import RoomsPage from "../pages/frontend/RoomsPage";
 import BookingPage from "../pages/frontend/BookingPage";
 import BookingTrackingPage from "../pages/frontend/BookingTrackingPage";
-import CafePage from "../pages/frontend/CafePage";
 import LoginPage from "../pages/frontend/LoginPage";
 import RegisterPage from "../pages/frontend/RegisterPage";
 
@@ -27,7 +26,6 @@ const AppRouter = () => {
         <Route path="/rooms" element={<RoomsPage />} />
         <Route path="/booking" element={<BookingPage />} />
         <Route path="/booking-tracking" element={<BookingTrackingPage />} />
-        <Route path="/cafe" element={<CafePage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
       </Route>
